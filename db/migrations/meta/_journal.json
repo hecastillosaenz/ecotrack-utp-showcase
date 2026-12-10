@@ -1,0 +1,48 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796228445375,
+      "tag": "0000_esquema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796228445765,
+      "tag": "0001_reglas_y_vistas",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796706745380,
+      "tag": "0002_categoria_infraestructura",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796710061606,
+      "tag": "0003_dominio_institucional",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796762223733,
+      "tag": "0004_perfil_foto",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796833787460,
+      "tag": "0005_seguridad_cuentas",
+      "breakpoints": true
+    }
+  ]
+}

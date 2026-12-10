@@ -1,0 +1,112 @@
+id,epica,titulo,prioridad,sp,sprint,edt,depende_de
+HU-01,E1 · Acceso y roles,Pantalla de inicio de sesión,Must,2,1,3.1,"HU-105, HU-108"
+HU-02,E1 · Acceso y roles,Autenticar con Auth.js y conservar la sesión,Must,3,1,3.1,"HU-01, HU-04"
+HU-03,E1 · Acceso y roles,Mostrar error genérico y cerrar sesión,Must,1,1,3.1,HU-02
+HU-04,E1 · Acceso y roles,Usuarios con rol y contraseña cifrada,Must,2,1,3.1,HU-100
+HU-05,E1 · Acceso y roles,Redirigir por rol y proteger rutas,Must,2,1,3.1,"HU-02, HU-04"
+HU-06,E1 · Acceso y roles,Autorización por rol en el servidor (incidencias y fotos),Must,3,1,3.1,"HU-101, HU-04, HU-02"
+HU-07,E1 · Acceso y roles,Autorización del resto de las tablas,Must,2,1,3.1,"HU-102, HU-06"
+HU-08,E1 · Acceso y roles,Bucket privado de Railway y URL firmadas,Must,2,1,3.1,"HU-101, HU-106"
+HU-09,E1 · Acceso y roles,Pruebas de la matriz de permisos,Must,2,1,3.1,"HU-06, HU-07, HU-08"
+HU-10,E2 · Reporte de incidencias,Capturar o adjuntar la fotografía,Must,2,1,3.2,"HU-108, HU-05"
+HU-11,E2 · Reporte de incidencias,Validar y comprimir la imagen en el cliente,Must,2,1,3.2,HU-10
+HU-12,E2 · Reporte de incidencias,Subir la foto al almacenamiento privado,Must,3,1,3.2,"HU-11, HU-08"
+HU-13,E2 · Reporte de incidencias,Selector jerárquico edificio → piso → espacio,Must,3,1,3.2,"HU-88, HU-108"
+HU-14,E2 · Reporte de incidencias,Reglas de obligatoriedad de la ubicación,Must,1,1,3.2,HU-13
+HU-15,E2 · Reporte de incidencias,Selector de las siete categorías,Must,2,1,3.2,HU-108
+HU-16,E2 · Reporte de incidencias,Descripción opcional de 280 caracteres,Must,1,1,3.2,HU-15
+HU-17,E2 · Reporte de incidencias,Registrar la corrección de la categoría sugerida,Must,1,1,3.2,HU-15
+HU-18,E2 · Reporte de incidencias,"Casilla ""hay riesgo para las personas""",Must,1,1,3.2,HU-108
+HU-19,E2 · Reporte de incidencias,Crear la incidencia y su primer evento,Must,3,1,3.2,"HU-12, HU-14, HU-17, HU-16, HU-18, HU-102, HU-06"
+HU-20,E2 · Reporte de incidencias,"Código de seguimiento y pantalla ""Enviado""",Must,2,1,3.2,HU-19
+HU-21,E2 · Reporte de incidencias,Conservar el formulario y reintentar sin duplicar,Must,3,1,3.2,HU-19
+HU-22,E2 · Reporte de incidencias,Lista de mis reportes,Must,2,1,3.2,HU-20
+HU-23,E2 · Reporte de incidencias,Detalle del reporte con línea de tiempo,Must,3,1,3.2,"HU-22, HU-08"
+HU-24,E2 · Reporte de incidencias,Estados en el lenguaje del usuario,Must,1,1,3.2,HU-22
+HU-25,E2 · Reporte de incidencias,Coordenadas de los edificios en el catálogo,Could,1,3,3.2,HU-88
+HU-26,E2 · Reporte de incidencias,Sugerir el edificio con la ubicación del dispositivo,Could,2,3,3.2,"HU-25, HU-13"
+HU-27,E3 · IA de visión,Contrato JSON y validador de la respuesta,Must,2,2,4.2,HU-102
+HU-28,E3 · IA de visión,Función de servidor que llama al modelo,Must,3,2,4.2,"HU-27, HU-106, HU-34"
+HU-29,E3 · IA de visión,Registrar cada predicción,Must,2,2,4.2,"HU-28, HU-102"
+HU-30,E3 · IA de visión,Disparo asíncrono sin bloquear el reporte,Must,3,2,4.2,"HU-28, HU-12"
+HU-31,E3 · IA de visión,Tarjeta de sugerencia en el formulario,Must,3,2,4.2,"HU-30, HU-15, HU-16"
+HU-32,E3 · IA de visión,"Modo manual ante fallo, tiempo de espera o JSON inválido",Must,2,2,4.2,HU-30
+HU-33,E3 · IA de visión,Avisar cuando la foto no es concluyente,Should,2,2,4.2,HU-31
+HU-34,E3 · IA de visión,Interruptor para desactivar la IA,Must,1,2,4.4,HU-103
+HU-35,E3 · IA de visión,Límite de solicitudes y de tamaño,Must,3,2,4.4,HU-28
+HU-36,E3 · IA de visión,Gasto acumulado y alerta al 80 %,Must,2,2,4.4,HU-29
+HU-37,E3 · IA de visión,Banco de fotos de prueba y manifiesto,Must,1,2,4.3,HU-106
+HU-38,E3 · IA de visión,Ejecutar la prueba de humo con el banco,Must,2,2,4.3,"HU-28, HU-37"
+HU-41,E3 · IA de visión,Registrar el resultado de la prueba de humo,Must,1,2,4.3,HU-38
+HU-42,E4 · Gestión operativa,Consulta de la bandeja ordenada,Must,2,2,3.3,"HU-103, HU-06"
+HU-43,E4 · Gestión operativa,Pantalla de la bandeja,Must,3,2,3.3,"HU-42, HU-109"
+HU-44,E4 · Gestión operativa,Filtros combinables,Must,3,2,3.3,HU-43
+HU-45,E4 · Gestión operativa,Verificar el rendimiento de la bandeja,Must,1,2,3.3,"HU-44, HU-93"
+HU-46,E4 · Gestión operativa,Detalle de una incidencia,Must,3,2,3.3,"HU-43, HU-08"
+HU-47,E4 · Gestión operativa,Línea de tiempo en el detalle,Must,2,2,3.3,"HU-46, HU-23"
+HU-48,E4 · Gestión operativa,Mostrar prioridad sugerida y confirmada,Must,1,2,3.3,HU-46
+HU-49,E4 · Gestión operativa,Validar y aplicar transiciones de estado,Must,3,2,3.3,"HU-102, HU-07"
+HU-50,E4 · Gestión operativa,Evento inmutable en cada cambio,Must,2,2,3.3,HU-49
+HU-51,E4 · Gestión operativa,Botones de transición según el estado,Must,2,2,3.3,"HU-50, HU-46"
+HU-52,E4 · Gestión operativa,Asignar un responsable,Must,3,2,3.3,"HU-51, HU-102"
+HU-53,E4 · Gestión operativa,Marcar duplicado o cancelado con motivo,Must,2,2,3.3,HU-51
+HU-54,E4 · Gestión operativa,Hoja de resolución con foto,Must,3,2,3.3,"HU-51, HU-12"
+HU-55,E4 · Gestión operativa,Regla de servidor del cierre,Must,2,2,3.3,"HU-54, HU-49"
+HU-56,E4 · Gestión operativa,Mostrar el cierre al estudiante,Must,1,2,3.3,"HU-55, HU-23"
+HU-57,E4 · Gestión operativa,Reabrir una incidencia resuelta,Should,2,3,3.3,HU-55
+HU-58,E4 · Gestión operativa,Contar las reaperturas para el indicador,Should,1,3,3.3,HU-57
+HU-59,E5 · Priorización y duplicados,Tabla de reglas de impacto y urgencia,Must,2,2,3.4,HU-103
+HU-60,E5 · Priorización y duplicados,Función pura de cálculo de prioridad,Must,3,2,3.4,HU-59
+HU-61,E5 · Priorización y duplicados,Regla de seguridad: riesgo implica P1,Must,1,2,3.4,"HU-60, HU-18"
+HU-63,E5 · Priorización y duplicados,Guardar y mostrar la prioridad sugerida,Must,2,2,3.4,"HU-61, HU-19"
+HU-64,E5 · Priorización y duplicados,Selector para confirmar o ajustar la prioridad,Must,2,2,3.4,"HU-48, HU-63"
+HU-65,E5 · Priorización y duplicados,Guardar la prioridad confirmada sin sobrescribir la sugerida,Must,2,2,3.4,"HU-64, HU-50"
+HU-66,E5 · Priorización y duplicados,Consulta de posibles duplicados,Should,2,3,3.5,HU-19
+HU-67,E5 · Priorización y duplicados,"Aviso ""¿Es el mismo problema?"" al enviar",Should,2,3,3.5,"HU-66, HU-19"
+HU-68,E5 · Priorización y duplicados,Vincular un duplicado a la original,Should,2,3,3.5,"HU-53, HU-66"
+HU-69,E6 · Analítica y resultados,Tiempos objetivo por prioridad,Must,2,3,5.1,HU-103
+HU-70,E6 · Analítica y resultados,Vistas SQL de los indicadores,Must,3,3,5.1,"HU-69, HU-58"
+HU-71,E6 · Analítica y resultados,Tarjetas de indicadores,Must,2,3,5.1,"HU-70, HU-109"
+HU-72,E6 · Analítica y resultados,Gráfico de tendencia semanal,Must,2,3,5.1,HU-70
+HU-73,E6 · Analítica y resultados,Ranking por edificio,Must,2,3,5.1,HU-70
+HU-74,E6 · Analítica y resultados,Distribución por categoría con su ODS,Must,2,3,5.1,"HU-70, HU-81"
+HU-75,E6 · Analítica y resultados,Filtros del dashboard,Must,3,3,5.1,"HU-71, HU-72, HU-73, HU-74"
+HU-76,E6 · Analítica y resultados,Rótulo permanente de datos sintéticos,Must,1,3,5.1,HU-71
+HU-81,E6 · Analítica y resultados,Correspondencia categoría → ODS,Should,1,3,5.3,HU-100
+HU-82,E6 · Analítica y resultados,Panel de incidencias por ODS,Should,2,3,5.3,"HU-81, HU-70"
+HU-83,E6 · Analítica y resultados,Mapa del campus con marcadores,Could,3,3,5.3,"HU-88, HU-108"
+HU-84,E6 · Analítica y resultados,Color y tamaño por carga abierta,Could,2,3,5.3,"HU-83, HU-70"
+HU-85,E6 · Analítica y resultados,Detalle al seleccionar un edificio,Could,2,3,5.3,HU-84
+HU-86,E6 · Analítica y resultados,Exportar la tabla filtrada a CSV,Could,2,3,5.1,HU-75
+HU-87,E7 · Datos y modo demostración,Formato y plantilla del CSV de ubicaciones,Must,1,1,2.1,HU-100
+HU-88,E7 · Datos y modo demostración,Importación idempotente del catálogo,Must,3,1,2.1,HU-87
+HU-89,E7 · Datos y modo demostración,Catálogo provisional,Must,1,1,2.1,HU-88
+HU-91,E7 · Datos y modo demostración,Escribir las incidencias de ejemplo,Must,3,2,2.3,"HU-89, HU-101"
+HU-92,E7 · Datos y modo demostración,Eventos coherentes de las incidencias de ejemplo,Must,3,2,2.3,"HU-91, HU-49"
+HU-93,E7 · Datos y modo demostración,Cargar los datos de ejemplo a la base,Must,2,2,2.3,"HU-92, HU-06"
+HU-94,E7 · Datos y modo demostración,Cuentas precargadas por rol,Must,2,3,6.3,HU-04
+HU-95,E7 · Datos y modo demostración,Acceso rápido del estudiante solo en demostración (retirada),Must,2,3,6.3,"HU-94, HU-01"
+HU-96,E7 · Datos y modo demostración,Comando de restablecimiento,Must,3,3,6.3,"HU-93, HU-94"
+HU-97,E7 · Datos y modo demostración,Indicador de entorno de demostración,Must,1,3,6.3,HU-109
+HU-98,E7 · Datos y modo demostración,Importar las fotografías reales,Should,2,2,2.2,"HU-37, HU-08"
+HU-99,E7 · Datos y modo demostración,Eliminar los metadatos de ubicación,Should,1,2,2.2,HU-98
+HU-100,E8 · Plataforma y calidad,Migración: usuarios y catálogo de ubicaciones,Must,3,1,7.2,HU-104
+HU-101,E8 · Plataforma y calidad,Migración: incidencias y fotos,Must,3,1,7.2,HU-100
+HU-102,E8 · Plataforma y calidad,"Migración: eventos, tareas y predicciones de IA",Must,3,1,7.2,HU-101
+HU-103,E8 · Plataforma y calidad,Índices y semillas de configuración,Must,2,1,7.2,HU-102
+HU-104,E8 · Plataforma y calidad,Repositorio y proyecto base,Must,2,1,7.1,—
+HU-105,E8 · Plataforma y calidad,Despliegue continuo en Railway,Must,2,1,7.1,HU-104
+HU-106,E8 · Plataforma y calidad,Variables de entorno en Railway,Must,1,1,7.1,HU-105
+HU-107,E8 · Plataforma y calidad,Tokens de diseño,Must,2,1,6.1,HU-104
+HU-108,E8 · Plataforma y calidad,Componentes base,Must,3,1,6.1,HU-107
+HU-109,E8 · Plataforma y calidad,Navegación por rol,Must,3,1,6.1,"HU-108, HU-05"
+HU-110,E8 · Plataforma y calidad,Manifiesto e íconos de la PWA,Should,2,3,6.2,HU-105
+HU-111,E8 · Plataforma y calidad,Registrar eventos de producto,Should,2,3,6.4,HU-19
+HU-112,E8 · Plataforma y calidad,Calcular el tiempo mediano de reporte,Should,1,3,6.4,HU-111
+HU-113,E8 · Plataforma y calidad,Contraste y estado sin depender del color,Should,1,3,6.2,HU-107
+HU-114,E8 · Plataforma y calidad,Etiquetas y objetivos táctiles,Should,2,3,6.2,HU-108
+HU-115,E8 · Plataforma y calidad,Lista de verificación del flujo de demostración,Must,2,3,6.4,HU-96
+HU-116,E8 · Plataforma y calidad,Ejecutar tres veces el flujo completo,Must,3,3,6.4,"HU-115, HU-71, HU-54"
+HU-117,E8 · Plataforma y calidad,Verificar permisos antes de la presentación,Must,1,3,6.4,"HU-09, HU-116"
+HU-118,E8 · Plataforma y calidad,Reglas del agente y plantilla de plan por historia,Must,1,1,7.1,HU-104
+HU-119,E8 · Plataforma y calidad,Categoría Daño en infraestructura y catálogo real de la UTP,Must,5,3,6.3,"HU-15, HU-27, HU-59, HU-81, HU-87, HU-91, HU-102"

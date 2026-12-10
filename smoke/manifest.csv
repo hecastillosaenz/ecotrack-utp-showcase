@@ -1,0 +1,17 @@
+image_id,file,label,kind,source
+UTP-01,utp-01.jpg,C3,clara,campus
+UTP-02,utp-02.jpg,C3,clara,campus
+UTP-03,utp-03.jpg,C7,clara,campus
+UTP-04,utp-04.jpg,C7,ambigua,campus
+UTP-05,utp-05.jpg,C3,ambigua,campus
+UTP-06,utp-06.jpg,C7,clara,campus
+UTP-07,utp-07.jpg,C7,clara,campus
+UTP-08,utp-08.jpg,C3,ambigua,campus
+UTP-09,utp-09.jpg,C7,clara,campus
+UTP-10,utp-10.jpg,C7,clara,campus
+UTP-11,utp-11.jpg,C7,clara,campus
+UTP-12,utp-12.jpg,C7,clara,campus
+UTP-13,utp-13.jpg,C7,clara,campus
+UTP-14,utp-14.jpg,C7,ambigua,campus
+UTP-15,utp-15.jpg,none,sin_incidencia,campus
+UTP-16,utp-16.jpg,C2,clara,campus

@@ -1,0 +1,17 @@
+image_id,file,label,kind,source,edificio,piso,espacio,captured_at,original_name
+UTP-01,utp-01.jpg,C3,clara,campus,Edificio No. 1,Piso 2,Pasillo piso 2,2026-11-03 09:07,31229632-b720-4ec0-b930-597c612dacbe
+UTP-02,utp-02.jpg,C3,clara,campus,Edificio No. 1,Piso 3,Aula 301,2026-11-04 10:14,3535da48-a6f2-4d78-a0aa-3d37f3120da5
+UTP-03,utp-03.jpg,C7,clara,campus,Edificio No. 3,Piso 2,Aula 201,2026-11-05 11:21,4057a884-0ac6-457f-a08b-0c020d235788
+UTP-04,utp-04.jpg,C7,ambigua,campus,Edificio No. 3,Piso 1,Aula 101,2026-11-06 12:28,4ec4f6c6-8a85-4e59-9d65-4d1bf8dc536d
+UTP-05,utp-05.jpg,C3,ambigua,campus,Edificio de Postgrado,Piso 1,Aula 101,2026-11-07 13:35,5d8520ec-2048-4b04-b244-eb7208be9ecb
+UTP-06,utp-06.jpg,C7,clara,campus,Edificio Administrativo,Planta baja,Oficina PB20,2026-11-08 14:42,5e6b4209-9a2f-4103-8459-01679e3fa383
+UTP-07,utp-07.jpg,C7,clara,campus,Edificio de Facilidades Estudiantiles,Piso 1,Oficina 120,2026-11-09 15:49,60e01ea5-ced2-42bb-b0ab-d472f74396c1
+UTP-08,utp-08.jpg,C3,ambigua,campus,Edificio de Laboratorios de Investigación e Innovación,Piso 2,Laboratorio 210,2026-11-10 08:56,65c764d1-29de-47e4-acff-301fef2294b8
+UTP-09,utp-09.jpg,C7,clara,campus,Edificio de Aulas,Piso 1,Pasillo piso 1,2026-11-11 09:03,7f35f14f-407c-4a14-abe5-587d8741c4c3
+UTP-10,utp-10.jpg,C7,clara,campus,Edificio No. 3,Piso 1,Pasillo piso 1,2026-11-12 10:10,8a778dca-817a-43fd-9bfb-6d1e1567af42
+UTP-11,utp-11.jpg,C7,clara,campus,Edificio Administrativo,Planta baja,Pasillo planta baja,2026-11-13 11:17,8be99e07-d2f6-4be6-88b7-79905007652c
+UTP-12,utp-12.jpg,C7,clara,campus,Edificio de Aulas,Piso 2,Aula 201,2026-11-14 12:24,9aae41ea-02bf-4dbc-8749-94853de0e4ec
+UTP-13,utp-13.jpg,C7,clara,campus,Edificio No. 1,Piso 1,Pasillo piso 1,2026-11-15 13:31,a36c2bc3-8971-43ab-9940-da41d32c5ab0
+UTP-14,utp-14.jpg,C7,ambigua,campus,Edificio de Postgrado,Piso 2,Aula 201,2026-11-16 14:38,c7d6ecdc-a18e-4a88-bb46-80d36913eff4
+UTP-15,utp-15.jpg,none,sin_incidencia,campus,Edificio No. 3,Piso 1,Pasillo piso 1,2026-11-17 09:45,contenedor-limpio
+UTP-16,utp-16.jpg,C2,clara,campus,Edificio No. 1,Piso 1,Pasillo piso 1,2026-11-18 10:52,bolsas-pasillo

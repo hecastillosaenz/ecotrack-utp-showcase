@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+/* Tokens de docs/UI-UX.md §2. Tailwind 4 los define aquí (no hay tailwind.config). */
+/* "static": emite todas las variables; sin esto Tailwind omite las que ninguna clase usa (p. ej. --color-p1-strip del mapa). */
+@theme static {
+  --color-primary: #1f6b3f;
+  --color-primary-dark: #164f2e;
+  --color-primary-soft: #e3f0e7;
+  --color-bg: #f2f3f0;
+  --color-surface: #ffffff;
+  --color-border: #e4e5e0;
+  --color-border-strong: #d3d6cf;
+  --color-text: #1f2420;
+  --color-text-muted: #5f6660;
+  --color-accent-lime: #cdeb76;
+  --color-sidebar: #16201b;
+  --color-synthetic-bg: #f8e1c4;
+  --color-synthetic-fg: #7a4b0f;
+  --color-danger: #8a2c1f;
+
+  --color-p1-bg: #f4d3ce;
+  --color-p1-fg: #8a2c1f;
+  --color-p1-strip: #b3261e;
+  --color-p2-bg: #f9e3c6;
+  --color-p2-fg: #7a4b0f;
+  --color-p2-strip: #a85a00;
+  --color-p3-bg: #f8f0c8;
+  --color-p3-fg: #6b5a00;
+  --color-p3-strip: #7a6800;
+  --color-p4-bg: #dcebdd;
+  --color-p4-fg: #164f2e;
+  --color-p4-strip: #2e7d4f;
+
+  --color-st-received-bg: #edece8;
+  --color-st-received-fg: #3f3f3f;
+  --color-st-validated-bg: #dce8f5;
+  --color-st-validated-fg: #1f4e79;
+  --color-st-assigned-bg: #e6e1f2;
+  --color-st-assigned-fg: #4b3b7a;
+  --color-st-progress-bg: #f9e3c6;
+  --color-st-progress-fg: #7a4b0f;
+  --color-st-resolved-bg: #dcebdd;
+  --color-st-resolved-fg: #164f2e;
+  --color-st-reopened-bg: #f4d3ce;
+  --color-st-reopened-fg: #8a2c1f;
+  --color-st-closed-bg: #edece8;
+  --color-st-closed-fg: #5a5a5a;
+
+  --shadow-card: 0 1px 2px rgb(22 32 27 / 0.05), 0 6px 20px rgb(22 32 27 / 0.06);
+  --radius-card: 1.25rem;
+  --radius-field: 0.875rem;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-display: var(--font-outfit), system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-size: 15px;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+  button:not(:disabled),
+  summary {
+    cursor: pointer;
+  }
+}

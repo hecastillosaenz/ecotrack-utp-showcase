@@ -1,0 +1,13 @@
+edificio,piso,espacio,tipo,lat,lng
+Edificio A,,,,9.0224,-79.5319
+Edificio A,Piso 1,Aula 101,aula,,
+Edificio A,Piso 1,Baño piso 1,baño,,
+Edificio A,Piso 1,Pasillo piso 1,pasillo,,
+Edificio B,,,,,
+Edificio B,Piso 1,Aula 101,aula,,
+Edificio B,Piso 1,Baño piso 1,baño,,
+Edificio B,Piso 1,Pasillo piso 1,pasillo,,
+Edificio C,,,,,
+Edificio C,Piso 1,Aula 101,aula,,
+Edificio C,Piso 1,Baño piso 1,baño,,
+Edificio C,Piso 1,Pasillo piso 1,pasillo,,
